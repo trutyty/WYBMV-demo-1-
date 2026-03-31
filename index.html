@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Be My Valentine 💖</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f0;
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: #ff4d6d;
+        }
+
+        button {
+            font-size: 20px;
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        #yesBtn {
+            background-color: #4CAF50;
+            color: white;
+            transition: transform 0.2s;
+        }
+
+        #noBtn {
+            background-color: #ff4d4d;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Will you be my Valentine? 💖</h1>
+
+    <button id="yesBtn" onclick="sayYes()">Yes 💘</button>
+    <button id="noBtn" onclick="growYes()">No 💔</button>
+
+    <script>
+        let scale = 1;
+
+        function growYes() {
+            scale += 0.2;
+            document.getElementById("yesBtn").style.transform = "scale(" + scale + ")";
+        }
+
+        function sayYes() {
+            document.body.innerHTML = "<h1>YAYYY!!! 💖💖💖</h1>";
+        }
+    </script>
+
+</body>
+</html>
